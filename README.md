@@ -1,5 +1,4 @@
 # Battleship Game (Console Version)
-
 ## Input Format
 The player enters ship coordinates in the format:
 x,y x,y x,y ...
